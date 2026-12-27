@@ -48,6 +48,4 @@ Fine-tuning **Qwen2.5-1.5B-Instruct** using supervised fine-tuning (SFT) and Gro
 
 ## Limitations
 
-Baseline accuracy is affected by strict answer-format requirements. The incremental GRPO improvement is not statistically significant at the 5% level and requires further validation across multiple seeds and larger evaluation sets.
-
-This repository contains experiment results and documentation. Original model-training code and checkpoints were not included in the supplied archive.
+Baseline accuracy is affected by strict answer-format requirements

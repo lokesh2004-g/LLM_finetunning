@@ -1,0 +1,4 @@
+phase,model,n_questions,n_correct,accuracy,n_invalid,invalid_rate,mean_response_tokens,elapsed_seconds,accuracy_percent,invalid_percent
+baseline,Qwen/Qwen2.5-1.5B-Instruct,500,151,0.302,282,0.564,167.036,4202.87,30.2,56.4
+after_sft,Qwen/Qwen2.5-1.5B-Instruct,500,257,0.514,3,0.006,84.694,3544.27,51.4,0.6
+after_grpo,Qwen/Qwen2.5-1.5B-Instruct,500,271,0.542,3,0.006,82.294,3481.27,54.2,0.6
